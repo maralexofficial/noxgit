@@ -1,13 +1,13 @@
-# Documentation
+# NoxGit documentation
 
-Guides and answers for NoxGit.
+Welcome — I'm glad you're here. I build NoxGit as maralexofficial because I wanted a GitHub client on my phone that feels like *my* desk, not like a feed someone else arranged for me. Notifications, activity, issues and pull requests, people, repositories: in NoxGit I put each of those into its own column, give it a name and a colour, and decide myself what belongs in it and what doesn't. When I open the app, I don't scroll through one long mixed list. I look at the columns I set up, and I see at a glance where something actually needs me.
 
-- [Getting started](getting-started.md)
-- [Sign-in](sign-in.md)
-- [Columns](columns.md)
-- [Notifications](notifications.md)
-- [Files & editor](files-editor.md)
-- [Updates](updates.md)
-- [Settings](settings.md)
-- [Privacy](privacy.md)
-- [Troubleshooting](troubleshooting.md)
+That idea runs through the whole app. I can filter a column down to today, to this week, to only my own items, or to items with comments where that makes sense. I can swipe things read or into the archive, and if I throw something away it lands in a trash can that is sorted by category, so nothing disappears by accident. And when I don't just want to read but actually fix something, the Files area lets me open my own repositories, search the code, edit a file, and commit the change straight from the phone.
+
+A few things mattered to me from the start, and I want to be honest about them here. Signing in is click-only: you tap, GitHub opens in the browser, you confirm, and you're back in the app — no code to type. A small broker helps with that sign-in, but it stores no tokens; your session stays encrypted on your device and is never deleted automatically. Notifications are local, with no push server in between, which also means they follow the sync interval you choose. And updates come as APK releases from this public repository, with a checksum check before anything installs.
+
+This documentation is written the way I'd explain the app to a friend sitting next to me: what each area does, the exact steps, my own tips, and the honest limits where something simply isn't possible yet. Start with [Getting started](getting-started.md) if the app is new to you, then read [Sign-in](sign-in.md) before your first login. After that, [Columns](columns.md) and [Files & editor](files-editor.md) are the two chapters I would not skip — they are the heart of NoxGit. [Notifications](notifications.md), [Updates](updates.md), [Settings](settings.md), [Privacy](privacy.md) and [Troubleshooting](troubleshooting.md) cover the rest.
+
+If something here is unclear, or if you run into a bug, write to me at [noxgit@maralex.xyz](mailto:noxgit@maralex.xyz) or open an issue in this repository. Real questions from real users are exactly what helps me make the app better — and if a page here confused you, that's my wording to fix, not your mistake.
+
+[← Back to the repository](../../README.md)
