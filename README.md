@@ -1,4 +1,4 @@
-![NoxGit](https://cdn.maralexno.de/noxgit/logos/noxgit-logo.png)
+![NoxGit](https://cdn.maralexno.de/noxgit/media/logos/noxgit-logo-transparent-on-dark-1024.png)
 
 # NoxGit
 
